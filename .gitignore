@@ -1,0 +1,29 @@
+# 运行时凭据与临时文件
+sid*.txt
+*_session*
+cookie*
+token*
+.env
+.env.*
+
+# 页面快照（体积大且含页面内容）
+*.html
+snap*.json
+sync_now.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Python / Node
+__pycache__/
+*.pyc
+node_modules/
+
+# 大文件
+*.zip
+*.pdf
